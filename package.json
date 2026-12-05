@@ -1,0 +1,13 @@
+{
+  "name": "banagar-ai-os",
+  "version": "5.0.0",
+  "private": true,
+  "description": "Banagar local-first PWA and GitHub Pages package",
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
